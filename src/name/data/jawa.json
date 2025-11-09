@@ -1,0 +1,8 @@
+[
+  { "name": "Slamet", "gender": "male",   "ethnicity": "jawa", "type": "first" },
+  { "name": "Wahyu",  "gender": "male",   "ethnicity": "jawa", "type": "first" },
+  { "name": "Rahayu", "gender": "female", "ethnicity": "jawa", "type": "first" },
+  { "name": "Sri",    "gender": "female", "ethnicity": "jawa", "type": "first" },
+  { "name": "Widodo", "gender": "all",    "ethnicity": "jawa", "type": "middle" },
+  { "name": "Nugroho","gender": "all",    "ethnicity": "jawa", "type": "middle" }
+]

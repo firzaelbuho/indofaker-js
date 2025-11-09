@@ -1,0 +1,7 @@
+[
+  { "name": "Togar", "gender": "male",   "ethnicity": "batak", "type": "first" },
+  { "name": "Rina",  "gender": "female", "ethnicity": "batak", "type": "first" },
+  { "name": "Simanjuntak", "gender": "all", "ethnicity": "batak", "type": "last" },
+  { "name": "Sitompul",    "gender": "all", "ethnicity": "batak", "type": "last" },
+  { "name": "Sihombing",   "gender": "all", "ethnicity": "batak", "type": "last" }
+]

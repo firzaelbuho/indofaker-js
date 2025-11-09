@@ -1,0 +1,6 @@
+[
+  { "name": "Rahmat", "gender": "male",   "ethnicity": "minang", "type": "first" },
+  { "name": "Akbar",  "gender": "male",   "ethnicity": "minang", "type": "middle" },
+  { "name": "Fitri",  "gender": "female", "ethnicity": "minang", "type": "first" },
+  { "name": "Aulia",  "gender": "female", "ethnicity": "minang", "type": "middle" }
+]

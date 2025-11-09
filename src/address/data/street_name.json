@@ -1,0 +1,40 @@
+{
+  "flower": [
+    "Mawar",
+    "Melati",
+    "Kenanga",
+    "Anggrek",
+    "Cempaka",
+    "Sedap Malam"
+  ],
+  "bird": [
+    "Garuda",
+    "Merpati",
+    "Kenari",
+    "Elang",
+    "Kutilang",
+    "Cendrawasih"
+  ],
+  "hero": [
+    "Diponegoro",
+    "Kartini",
+    "Sudirman",
+    "Pattimura",
+    "Cut Nyak Dien",
+    "Ki Hajar Dewantara"
+  ],
+  "tree": [
+    "Jati",
+    "Mahoni",
+    "Cemara",
+    "Beringin",
+    "Pinus",
+    "Randu"
+  ],
+  "nature": [
+    "Gunung Agung",
+    "Gunung Merapi",
+    "Sungai Kapuas",
+    "Sungai Mahakam"
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  { "name": "Ahmad",   "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Fatimah", "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Salem",   "gender": "all",    "ethnicity": "arab", "type": "last" }
+]

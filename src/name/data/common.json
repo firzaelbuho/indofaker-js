@@ -1,0 +1,11 @@
+[
+  { "name": "Budi",   "gender": "male",   "ethnicity": "all", "type": "first" },
+  { "name": "Andi",   "gender": "male",   "ethnicity": "all", "type": "first" },
+  { "name": "Dimas",  "gender": "male",   "ethnicity": "all", "type": "first" },
+  { "name": "Putri",  "gender": "female", "ethnicity": "all", "type": "first" },
+  { "name": "Rina",   "gender": "female", "ethnicity": "all", "type": "first" },
+  { "name": "Sari",   "gender": "female", "ethnicity": "all", "type": "first" },
+  { "name": "Pratama","gender": "all",    "ethnicity": "all", "type": "last" },
+  { "name": "Saputra","gender": "all",    "ethnicity": "all", "type": "last" },
+  { "name": "Santoso","gender": "all",    "ethnicity": "all", "type": "last" }
+]

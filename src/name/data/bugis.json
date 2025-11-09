@@ -1,0 +1,5 @@
+[
+  { "name": "Andi",  "gender": "male",   "ethnicity": "bugis", "type": "first" },
+  { "name": "Hasan", "gender": "male",   "ethnicity": "bugis", "type": "middle" },
+  { "name": "Sitti", "gender": "female", "ethnicity": "bugis", "type": "first" }
+]

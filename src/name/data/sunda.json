@@ -1,0 +1,6 @@
+[
+  { "name": "Asep",  "gender": "male",   "ethnicity": "sunda", "type": "first" },
+  { "name": "Ujang", "gender": "male",   "ethnicity": "sunda", "type": "first" },
+  { "name": "Eneng", "gender": "female", "ethnicity": "sunda", "type": "first" },
+  { "name": "Neng",  "gender": "female", "ethnicity": "sunda", "type": "first" }
+]

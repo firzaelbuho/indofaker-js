@@ -1,0 +1,7 @@
+[
+  { "name": "Kevin",  "gender": "male",   "ethnicity": "tionghoa", "type": "first" },
+  { "name": "Celine", "gender": "female", "ethnicity": "tionghoa", "type": "first" },
+  { "name": "Ong",    "gender": "all",    "ethnicity": "tionghoa", "type": "last" },
+  { "name": "Tan",    "gender": "all",    "ethnicity": "tionghoa", "type": "last" },
+  { "name": "Lim",    "gender": "all",    "ethnicity": "tionghoa", "type": "last" }
+]

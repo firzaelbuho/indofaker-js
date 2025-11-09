@@ -1,0 +1,1 @@
+export { getRandomName } from "./generator";

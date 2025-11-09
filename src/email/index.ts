@@ -1,0 +1,1 @@
+export { getRandomEmail } from "./generator";
