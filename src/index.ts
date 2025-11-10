@@ -1,11 +1,4 @@
-// Name
-export { getRandomName } from "./name";
-
-// Address
-export { getRandomAddress } from "./address";
-
-// Phone
-export { getRandomPhone } from "./phone";
-
-// Email
-export { getRandomEmail } from "./email";
+export * from "./name/index.js";
+export * from "./address/index.js";
+export * from "./phone/index.js";
+export * from "./email/index.js";

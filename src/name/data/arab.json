@@ -1,5 +1,36 @@
 [
-  { "name": "Ahmad",   "gender": "male",   "ethnicity": "arab", "type": "first" },
-  { "name": "Fatimah", "gender": "female", "ethnicity": "arab", "type": "first" },
-  { "name": "Salem",   "gender": "all",    "ethnicity": "arab", "type": "last" }
+  { "name": "Ahmad",      "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Muhammad",   "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Abdul",      "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Hassan",     "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Hussein",    "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Ali",        "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Omar",       "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Yusuf",      "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Ibrahim",    "gender": "male",   "ethnicity": "arab", "type": "first" },
+  { "name": "Salman",     "gender": "male",   "ethnicity": "arab", "type": "first" },
+
+  { "name": "Aisyah",     "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Fatimah",    "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Maryam",     "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Zahra",      "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Salma",      "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Layla",      "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Khadijah",   "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Hana",       "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Yasmin",     "gender": "female", "ethnicity": "arab", "type": "first" },
+  { "name": "Salsabila",  "gender": "female", "ethnicity": "arab", "type": "first" },
+
+  
+  { "name": "Alatas",     "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Alaydrus",   "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Assegaf",    "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "As-Shihab",  "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Al-Jufri",   "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Baraqbah",   "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Basaiban",   "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Bahreisy",   "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Shihab",     "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Alkatiri",     "gender": "all",    "ethnicity": "arab", "type": "last" },
+  { "name": "Salem",      "gender": "all",    "ethnicity": "arab", "type": "last" }
 ]

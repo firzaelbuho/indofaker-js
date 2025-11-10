@@ -1,5 +1,34 @@
 [
-  { "name": "Andi",  "gender": "male",   "ethnicity": "bugis", "type": "first" },
-  { "name": "Hasan", "gender": "male",   "ethnicity": "bugis", "type": "middle" },
-  { "name": "Sitti", "gender": "female", "ethnicity": "bugis", "type": "first" }
+  { "name": "Andi",     "gender": "all",    "ethnicity": "bugis", "type": "first" },
+  { "name": "La",       "gender": "male",   "ethnicity": "bugis", "type": "first" },
+  { "name": "I",        "gender": "female", "ethnicity": "bugis", "type": "first" },
+
+  { "name": "La Ode",   "gender": "male",   "ethnicity": "bugis", "type": "first" },
+  { "name": "La Udin",  "gender": "male",   "ethnicity": "bugis", "type": "first" },
+  { "name": "La Pata",  "gender": "male",   "ethnicity": "bugis", "type": "first" },
+  { "name": "La Ode Musa", "gender": "male", "ethnicity": "bugis", "type": "first" },
+
+  { "name": "Hasan",    "gender": "male",   "ethnicity": "bugis", "type": "middle" },
+  { "name": "Rahman",   "gender": "male",   "ethnicity": "bugis", "type": "middle" },
+  { "name": "Jamal",    "gender": "male",   "ethnicity": "bugis", "type": "middle" },
+  { "name": "Basri",    "gender": "male",   "ethnicity": "bugis", "type": "middle" },
+
+  { "name": "Sitti",    "gender": "female", "ethnicity": "bugis", "type": "first" },
+  { "name": "Siti",     "gender": "female", "ethnicity": "bugis", "type": "first" },
+  { "name": "Sitiya",   "gender": "female", "ethnicity": "bugis", "type": "first" },
+  { "name": "I Nunu",   "gender": "female", "ethnicity": "bugis", "type": "first" },
+  { "name": "I Sari",   "gender": "female", "ethnicity": "bugis", "type": "first" },
+  { "name": "I Dewi",   "gender": "female", "ethnicity": "bugis", "type": "first" },
+
+  { "name": "Syamsuddin", "gender": "male",   "ethnicity": "bugis", "type": "last" },
+  { "name": "Usman",      "gender": "male",   "ethnicity": "bugis", "type": "last" },
+  { "name": "Abdullah",   "gender": "all",    "ethnicity": "bugis", "type": "last" },
+  { "name": "Rahim",      "gender": "all",    "ethnicity": "bugis", "type": "last" },
+  { "name": "Mansur",     "gender": "all",    "ethnicity": "bugis", "type": "last" },
+
+  { "name": "Mallarangeng", "gender": "all", "ethnicity": "bugis", "type": "last" },
+  { "name": "Mattalatta",   "gender": "all", "ethnicity": "bugis", "type": "last" },
+  { "name": "Pareweng",     "gender": "all", "ethnicity": "bugis", "type": "last" },
+  { "name": "Petta",        "gender": "all", "ethnicity": "bugis", "type": "last" },
+  { "name": "Bone",         "gender": "all", "ethnicity": "bugis", "type": "last" }
 ]

@@ -1,10 +1,10 @@
-import provincesRaw from "../address/data/provinces.json" assert { type: "json" };
-import regenciesRaw from "../address/data/regencies.json" assert { type: "json" };
-import districtsRaw from "../address/data/districts.json" assert { type: "json" };
-import villagesRaw from "../address/data/villages.json" assert { type: "json" };
+import provincesRaw from "./data/provinces.json" with { type: "json" };;
+import regenciesRaw from "./data/regencies.json" with { type: "json" };;
+import districtsRaw from "./data/districts.json" with { type: "json" };;
+import villagesRaw from "./data/villages.json" with { type: "json" };;
 
-import { pick } from "../utils/random";
-import type { Province, Regency, District, Village } from "./types";
+import { pick } from "../utils/random.js";
+import type { Province, Regency, District, Village } from "./types.js";
 
 export const provinces = provincesRaw as Province[];
 export const regencies = regenciesRaw as Regency[];

@@ -1,5 +1,30 @@
 [
-  { "name": "Wayan", "gender": "male",   "ethnicity": "bali", "type": "first" },
-  { "name": "Made",  "gender": "male",   "ethnicity": "bali", "type": "first" },
-  { "name": "Ni Luh","gender": "female", "ethnicity": "bali", "type": "first" }
+  { "name": "I Wayan",   "gender": "male",   "ethnicity": "bali", "type": "first" },
+  { "name": "I Putu",    "gender": "male",   "ethnicity": "bali", "type": "first" },
+  { "name": "I Made",    "gender": "male",   "ethnicity": "bali", "type": "first" },
+  { "name": "I Kadek",   "gender": "male",   "ethnicity": "bali", "type": "first" },
+  { "name": "I Nyoman",  "gender": "male",   "ethnicity": "bali", "type": "first" },
+  { "name": "I Komang",  "gender": "male",   "ethnicity": "bali", "type": "first" },
+  { "name": "I Ketut",   "gender": "male",   "ethnicity": "bali", "type": "first" },
+
+  { "name": "Ni Wayan",  "gender": "female", "ethnicity": "bali", "type": "first" },
+  { "name": "Ni Luh",    "gender": "female", "ethnicity": "bali", "type": "first" },
+  { "name": "Ni Made",   "gender": "female", "ethnicity": "bali", "type": "first" },
+  { "name": "Ni Kadek",  "gender": "female", "ethnicity": "bali", "type": "first" },
+  { "name": "Ni Nyoman", "gender": "female", "ethnicity": "bali", "type": "first" },
+  { "name": "Ni Komang", "gender": "female", "ethnicity": "bali", "type": "first" },
+  { "name": "Ni Ketut",  "gender": "female", "ethnicity": "bali", "type": "first" },
+
+  { "name": "Surya",     "gender": "all",    "ethnicity": "bali", "type": "middle" },
+  { "name": "Sukma",     "gender": "all",    "ethnicity": "bali", "type": "middle" },
+  { "name": "Dharma",    "gender": "all",    "ethnicity": "bali", "type": "middle" },
+  { "name": "Adi",       "gender": "all",    "ethnicity": "bali", "type": "middle" },
+  { "name": "Gede",      "gender": "all",    "ethnicity": "bali", "type": "middle" },
+
+  { "name": "Suardana",  "gender": "all",    "ethnicity": "bali", "type": "last" },
+  { "name": "Artawan",   "gender": "all",    "ethnicity": "bali", "type": "last" },
+  { "name": "Wardana",   "gender": "all",    "ethnicity": "bali", "type": "last" },
+  { "name": "Mahendra",  "gender": "all",    "ethnicity": "bali", "type": "last" },
+  { "name": "Aryawan",   "gender": "all",    "ethnicity": "bali", "type": "last" },
+  { "name": "Cahyadi",   "gender": "all",    "ethnicity": "bali", "type": "last" }
 ]

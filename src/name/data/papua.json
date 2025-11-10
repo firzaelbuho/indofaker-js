@@ -1,5 +1,34 @@
 [
-  { "name": "Yohanis", "gender": "male",   "ethnicity": "papua", "type": "first" },
-  { "name": "Marthin", "gender": "male",   "ethnicity": "papua", "type": "first" },
-  { "name": "Maria",   "gender": "female", "ethnicity": "papua", "type": "first" }
+  { "name": "Yohanis",  "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Marthin",  "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Edison",   "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Markus",   "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Benardi",  "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Dominggus","gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Benny",    "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Simson",   "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Barnabas", "gender": "male",   "ethnicity": "papua", "type": "first" },
+  { "name": "Yesaya",   "gender": "male",   "ethnicity": "papua", "type": "first" },
+
+  { "name": "Maria",    "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Selina",   "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Martha",   "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Yohana",   "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Lidia",    "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Magdalena","gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Helena",   "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Kristina", "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Naomi",    "gender": "female", "ethnicity": "papua", "type": "first" },
+  { "name": "Ruth",     "gender": "female", "ethnicity": "papua", "type": "first" },
+
+  { "name": "Wanimbo",  "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Wenda",    "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Tabuni",   "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Kogoya",   "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Wakum",    "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Itlay",    "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Murib",    "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Dabi",     "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Dogopia",  "gender": "all", "ethnicity": "papua", "type": "last" },
+  { "name": "Make",     "gender": "all", "ethnicity": "papua", "type": "last" }
 ]

@@ -1,5 +1,5 @@
-import { randint } from "../utils/random";
-import type { Province, Regency, District, Village } from "./types";
+import { randint } from "../utils/random.js";
+import type { Province, Regency, District, Village } from "./types.js";
 
 function postalCode(): string {
   return String(randint(10000, 99999));

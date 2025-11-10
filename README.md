@@ -10,17 +10,17 @@ Works in JavaScript, TypeScript, Node.js, and Bun.
 
 **npm**
 ```
-npm install indofaker
+npm install indofaker@latest
 ```
 
 **pnpm**
 ```
-pnpm install indofaker
+pnpm install indofaker@latest
 ```
 
 **bun**
 ```
-bun add indofaker
+bun add indofaker@latest
 ```
 
 ---

@@ -1,5 +1,5 @@
-import { randint } from "../utils/random";
-import type { Ethnicity, Gender } from "./types";
+import { randint } from "../utils/random.js";
+import type { Ethnicity, Gender } from "./types.js";
 
 const ethnicityWeights: [Exclude<Ethnicity, "random">, number][] = [
   ["common",   20],

@@ -1,6 +1,6 @@
-import operatorsRaw from "../phone/data/operators.json" assert { type: "json" };
-import { pick, randint } from "../utils/random";
-import type { Operator, Provider } from "./types";
+import operatorsRaw from "../phone/data/operators.json" with { type: "json" };
+import { pick, randint } from "../utils/random.js";
+import type { Operator, Provider } from "./types.js";
 
 const operators: Operator[] = (operatorsRaw as any[]).map(o => ({
   id: o.id,

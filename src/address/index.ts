@@ -1,3 +1,3 @@
-export { getRandomAddress } from "./generator";
+export { getRandomAddress } from "./generator.js";
 
 

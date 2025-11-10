@@ -1,1 +1,1 @@
-export { getRandomName } from "./generator";
+export { getRandomName } from "./generator.js";

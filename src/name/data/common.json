@@ -1,11 +1,45 @@
 [
-  { "name": "Budi",   "gender": "male",   "ethnicity": "all", "type": "first" },
-  { "name": "Andi",   "gender": "male",   "ethnicity": "all", "type": "first" },
-  { "name": "Dimas",  "gender": "male",   "ethnicity": "all", "type": "first" },
-  { "name": "Putri",  "gender": "female", "ethnicity": "all", "type": "first" },
-  { "name": "Rina",   "gender": "female", "ethnicity": "all", "type": "first" },
-  { "name": "Sari",   "gender": "female", "ethnicity": "all", "type": "first" },
-  { "name": "Pratama","gender": "all",    "ethnicity": "all", "type": "last" },
-  { "name": "Saputra","gender": "all",    "ethnicity": "all", "type": "last" },
-  { "name": "Santoso","gender": "all",    "ethnicity": "all", "type": "last" }
+  { "name": "Budi",    "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Andi",    "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Dimas",   "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Rizky",   "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Arif",    "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Yoga",    "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Fajar",   "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Rudi",    "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Rio",     "gender": "male", "ethnicity": "common", "type": "first" },
+  { "name": "Toni",    "gender": "male", "ethnicity": "common", "type": "first" },
+
+  
+  { "name": "Putri",   "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Rina",    "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Sari",    "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Dewi",    "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Ayu",     "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Novi",    "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Citra",   "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Lia",     "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Maya",    "gender": "female", "ethnicity": "common", "type": "first" },
+  { "name": "Intan",   "gender": "female", "ethnicity": "common", "type": "first" },
+
+  
+  { "name": "Setia",   "gender": "all", "ethnicity": "common", "type": "middle" },
+  { "name": "Wahyu",   "gender": "all", "ethnicity": "common", "type": "middle" },
+  { "name": "Adi",     "gender": "all", "ethnicity": "common", "type": "middle" },
+  { "name": "Putra",   "gender": "male",   "ethnicity": "common", "type": "middle" },
+  { "name": "Putri",   "gender": "female", "ethnicity": "common", "type": "middle" },
+
+
+  { "name": "Pratama",   "gender": "all", "ethnicity": "common", "type": "last" },
+  { "name": "Saputra",   "gender": "all", "ethnicity": "common", "type": "last" },
+  { "name": "Santoso",   "gender": "all", "ethnicity": "common", "type": "last" },
+  { "name": "Setiawan",  "gender": "male",   "ethnicity": "common", "type": "last" },
+  { "name": "Wulandari", "gender": "female", "ethnicity": "common", "type": "last" },
+  { "name": "Permata",   "gender": "female", "ethnicity": "common", "type": "last" },
+  { "name": "Wijaya",    "gender": "all", "ethnicity": "common", "type": "last" },
+  { "name": "Kusuma",    "gender": "all", "ethnicity": "common", "type": "last" },
+  { "name": "Mahendra",  "gender": "all", "ethnicity": "common", "type": "last" },
+  { "name": "Anggraini", "gender": "female", "ethnicity": "common", "type": "last" }
+
+
 ]

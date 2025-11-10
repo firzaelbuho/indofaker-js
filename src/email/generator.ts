@@ -1,5 +1,6 @@
-import { getRandomName } from "../name";
-import { randint, pick } from "../utils/random";
+import { getRandomName } from "../name/index.js";
+
+import { randint, pick } from "../utils/random.js";
 
 type EmailOptions = {
   domain?: string; // default: gmail.com

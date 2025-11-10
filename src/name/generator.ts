@@ -1,17 +1,17 @@
-import { pickEthnicity, pickGender } from "./pickers";
-import type { NameEntry, Ethnicity, Gender } from "./types";
-import { pick, randint } from "../utils/random";
+import { pickEthnicity, pickGender } from "./pickers.js";
+import type { NameEntry, Ethnicity, Gender } from "./types.js";
+import { pick, randint } from "../utils/random.js";
 
-import commonRaw   from "./data/common.json"   assert { type: "json" };
-import jawaRaw     from "./data/jawa.json"     assert { type: "json" };
-import sundaRaw    from "./data/sunda.json"    assert { type: "json" };
-import batakRaw    from "./data/batak.json"    assert { type: "json" };
-import minangRaw   from "./data/minang.json"   assert { type: "json" };
-import bugisRaw    from "./data/bugis.json"    assert { type: "json" };
-import baliRaw     from "./data/bali.json"     assert { type: "json" };
-import papuaRaw    from "./data/papua.json"    assert { type: "json" };
-import tionghoaRaw from "./data/tionghoa.json" assert { type: "json" };
-import arabRaw     from "./data/arab.json"     assert { type: "json" };
+import commonRaw   from "./data/common.json"    with { type: "json" };
+import jawaRaw     from "./data/jawa.json"     with { type: "json" };
+import sundaRaw    from "./data/sunda.json"    with { type: "json" };
+import batakRaw    from "./data/batak.json"    with { type: "json" };
+import minangRaw   from "./data/minang.json"  with { type: "json" };
+import bugisRaw    from "./data/bugis.json"    with { type: "json" };
+import baliRaw     from "./data/bali.json"     with { type: "json" };
+import papuaRaw    from "./data/papua.json"   with { type: "json" };
+import tionghoaRaw from "./data/tionghoa.json" with { type: "json" };
+import arabRaw     from "./data/arab.json"     with { type: "json" };
 
 const pools: Record<Exclude<Ethnicity, "random">, NameEntry[]> = {
   common:   commonRaw   as NameEntry[],

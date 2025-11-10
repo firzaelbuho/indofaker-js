@@ -1,2 +1,2 @@
-export { getRandomPhone, listProviders } from "./generator";
-export type { Provider } from "./types";
+export { getRandomPhone, listProviders } from "./generator.js";
+export type { Provider } from "./types.js";

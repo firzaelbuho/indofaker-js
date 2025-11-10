@@ -1,6 +1,6 @@
-import { pickRegion } from "./pickers";
-import { street } from "./street";
-import { formatAddress } from "./format";
+import { pickRegion } from "./pickers.js";
+import { street } from "./street.js";
+import { formatAddress } from "./format.js";
 
 type AddressOptions = {
   lang?: "id" | "en"; // default "id"
